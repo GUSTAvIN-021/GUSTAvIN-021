@@ -6,6 +6,10 @@
 
 </div>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/GUSTAvIN-021/SobreMim/main/assets/teia.svg" width="100%" alt="Teia decorativa" />
+</p>
+
 ## Sobre mim
 Sou de São Gonçalo/RJ, técnico em Informática e estudante de Engenharia de Computação no IFRJ. Busco minha primeira vaga como **Desenvolvedor Júnior, front-end ou full stack**.
 
